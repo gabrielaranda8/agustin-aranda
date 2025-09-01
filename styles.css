@@ -224,7 +224,6 @@ body {
     background: linear-gradient(135deg, #ff6b6b, #4ecdc4);
     padding: 4px;
     position: relative;
-    animation: rotate 20s linear infinite;
 }
 
 .profile-image {
@@ -252,24 +251,31 @@ body {
 
 .audio-waves {
     display: flex;
-    align-items: flex-end;
-    gap: 4px;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
     position: relative;
     z-index: 2;
+    height: 100px;
 }
 
 .wave {
-    width: 4px;
+    width: 8px;
     background: linear-gradient(to top, #ff6b6b, #4ecdc4);
-    border-radius: 2px;
-    animation: wave 1.5s ease-in-out infinite;
+    border-radius: 4px;
+    animation: wave 1.2s ease-in-out infinite;
+    box-shadow: 0 0 10px rgba(255, 107, 107, 0.5);
 }
 
-.wave:nth-child(1) { height: 20px; animation-delay: 0s; }
-.wave:nth-child(2) { height: 35px; animation-delay: 0.1s; }
-.wave:nth-child(3) { height: 50px; animation-delay: 0.2s; }
-.wave:nth-child(4) { height: 35px; animation-delay: 0.3s; }
-.wave:nth-child(5) { height: 20px; animation-delay: 0.4s; }
+.wave:nth-child(1) { height: 30px; animation-delay: 0s; }
+.wave:nth-child(2) { height: 50px; animation-delay: 0.1s; }
+.wave:nth-child(3) { height: 35px; animation-delay: 0.2s; }
+.wave:nth-child(4) { height: 70px; animation-delay: 0.3s; }
+.wave:nth-child(5) { height: 90px; animation-delay: 0.4s; }
+.wave:nth-child(6) { height: 70px; animation-delay: 0.5s; }
+.wave:nth-child(7) { height: 35px; animation-delay: 0.6s; }
+.wave:nth-child(8) { height: 50px; animation-delay: 0.7s; }
+.wave:nth-child(9) { height: 30px; animation-delay: 0.8s; }
 
 .hero-stats {
     display: flex;
@@ -872,8 +878,10 @@ section {
 }
 
 @keyframes wave {
-    0%, 100% { transform: scaleY(1); }
-    50% { transform: scaleY(1.5); }
+    0%, 100% { transform: scaleY(0.3); }
+    25% { transform: scaleY(1.2); }
+    50% { transform: scaleY(1.8); }
+    75% { transform: scaleY(0.8); }
 }
 
 @keyframes equalizer {
